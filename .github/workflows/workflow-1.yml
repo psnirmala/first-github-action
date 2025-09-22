@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: echo a string
-        run: echo "This is my first action"  
+        run: echo "This is my first action --- fourth"  
